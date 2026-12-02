@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>JEE Main & Advanced CBT Portal</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef2f7;--fg:#1d2733;--card:#fff;--bd:#c9d3e0;--pri:#1f5aa6;--pri2:#2f7bd6;--mut:#5b6b7d;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161d;--fg:#e6edf5;--card:#18212b;--bd:#2f3d4d;--pri:#3b82d6;--pri2:#5b9be6;--mut:#9fb0c3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10161d;--fg:#e6edf5;--card:#18212b;--bd:#2f3d4d;--pri:#3b82d6;--pri2:#5b9be6;--mut:#9fb0c3;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 Arial,Helvetica,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:12px}.card{background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:14px;margin-bottom:12px}
+h1,h2,h3{margin:.3em 0}.btn{border:1px solid var(--bd);background:var(--card);color:var(--fg);padding:8px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.btn.p{background:var(--pri);color:#fff;border-color:var(--pri)}.btn.g{background:#28a745;color:#fff;border-color:#28a745}.btn.pu{background:#7b3fa0;color:#fff;border-color:#7b3fa0}.btn.r{background:#d9391f;color:#fff;border-color:#d9391f}.btn:disabled{opacity:.5}
+.big{width:100%;padding:14px;font-size:16px;font-weight:700}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.mut{color:var(--mut)}
+textarea,select,input[type=text]{width:100%;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:4px;padding:8px;font:inherit}
+.err{background:#fde8e6;color:#8a1c10;border:1px solid #e9a79f;padding:10px;border-radius:4px;margin:8px 0;font-size:13px}
+.hd{background:var(--pri);color:#fff;padding:8px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.tm{font:700 20px monospace;background:#fff;color:#1d2733;padding:2px 10px;border-radius:4px}.tm.red{background:#d9391f;color:#fff}
+.tabs{display:flex;gap:2px;background:var(--card);border-bottom:2px solid var(--pri);overflow-x:auto}.tab{padding:8px 16px;cursor:pointer;white-space:nowrap;border:1px solid var(--bd);border-bottom:0;background:var(--bg)}.tab.on{background:var(--pri);color:#fff}
+.sub .tab{padding:5px 12px;font-size:12px}.sub .tab.on{background:var(--pri2)}
+.ex{display:grid;grid-template-columns:1fr 300px;gap:10px;padding:10px}@media(max-width:800px){.ex{grid-template-columns:1fr}}
+.qa{min-height:300px}.opt{display:flex;gap:8px;align-items:flex-start;padding:8px;border:1px solid var(--bd);border-radius:4px;margin:6px 0;cursor:pointer}.opt.on{background:rgba(47,123,214,.15);border-color:var(--pri2)}
+.pal{display:flex;flex-wrap:wrap}.pq{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;margin:3px;font-weight:700;cursor:pointer;color:#fff;position:relative;font-size:13px}
+.s0{background:#dcdcdc;color:#333;border-radius:4px}.s1{background:#e0412f;border-radius:4px 4px 50% 50%}.s2{background:#2eaa4a;border-radius:50% 50% 4px 4px}.s3{background:#7b3fa0;border-radius:50%}.s4{background:#7b3fa0;border-radius:50%}.s4:after{content:"";position:absolute;right:1px;bottom:1px;width:11px;height:11px;border-radius:50%;background:#2eaa4a;border:2px solid #fff}
+.cur{outline:3px solid #f5a623}.lg{display:grid;grid-template-columns:1fr 1fr;gap:4px;font-size:12px}.lg div{display:flex;align-items:center;gap:6px}.lg .pq{width:26px;height:26px;margin:0;font-size:11px}
+.mo{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:50;padding:12px}.md{background:var(--card);color:var(--fg);border-radius:8px;padding:16px;max-width:760px;width:100%;max-height:88vh;overflow:auto}
+.kp{display:grid;grid-template-columns:repeat(3,56px);gap:5px;margin-top:8px}.kp .btn{padding:10px 0;font-size:16px}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--bd);padding:5px 7px;text-align:left;font-size:12px;vertical-align:top}th{background:var(--bg)}
+.sc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.sc div{background:var(--bg);border:1px solid var(--bd);border-radius:6px;padding:10px}.sc b{font-size:22px;display:block}
+.mt{width:100%;margin:8px 0}.mt td{padding:6px}
+.ok{color:#1c8a3a;font-weight:700}.bad{color:#d9391f;font-weight:700}
+.ov{overflow-x:auto}
+.pbtn{display:none}
+@media(max-width:800px){.pbtn{display:block;position:fixed;right:8px;bottom:56px;z-index:30}.sb{position:fixed;top:0;right:0;bottom:0;width:min(86vw,320px);background:var(--bg);overflow:auto;transform:translateX(105%);transition:transform .2s;z-index:40;padding:8px;box-shadow:-4px 0 12px rgba(0,0,0,.3)}.sb.open{transform:none}}
+#printRoot{display:none}
+@media print{body>*:not(#printRoot){display:none!important}body{background:#fff!important;color:#000!important}#printRoot{display:block;font:11px/1.45 Arial,sans-serif;color:#000}#printRoot *{-webkit-print-color-adjust:exact;print-color-adjust:exact}#printRoot h1{font-size:20px;margin:0 0 4px}#printRoot h2{font-size:14px;margin:14px 0 6px;border-bottom:2px solid #1f5aa6;padding-bottom:2px;break-after:avoid}#printRoot table{border-collapse:collapse;width:100%}#printRoot th,#printRoot td{border:1px solid #bbb;padding:3px 5px;background:#fff;color:#000;font-size:10px}#printRoot th{background:#e8eef7}.qb{break-inside:avoid;border:1px solid #bbb;border-radius:4px;padding:6px;margin:6px 0}.cg{display:flex;flex-wrap:wrap;gap:8px}.sl{background:#f3f6fb;padding:4px 6px;margin-top:4px}.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.k4 div{border:1px solid #bbb;padding:4px 6px;border-radius:4px}.k4 b{font-size:15px;display:block}@page{size:A4;margin:12mm}}
+</style></head><body><div id="root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script><script>tailwind.config={corePlugins:{preflight:false}}</script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script type="module">
+// ===================== FIREBASE SETUP (paste your keys) =====================
+// 1) console.firebase.google.com -> Add project.
+// 2) Build > Authentication > Sign-in method: enable "Email/Password" and "Google".
+//    Authentication > Settings > Authorized domains: add the domain you host this file on.
+// 3) Build > Firestore Database > Create database, then set Rules to:
+//    rules_version = '2'; service cloud.firestore { match /databases/{db}/documents {
+//      match /users/{uid}/{document=**} { allow read, write: if request.auth != null && request.auth.uid == uid; } } }
+// 4) Project settings > Your apps > Web (</>) > copy the config object into the fields below.
+const firebaseConfig = {
+  apiKey: "PASTE_API_KEY",
+  authDomain: "PASTE_PROJECT.firebaseapp.com",
+  projectId: "PASTE_PROJECT_ID",
+  storageBucket: "PASTE_PROJECT.appspot.com",
+  messagingSenderId: "PASTE_SENDER_ID",
+  appId: "PASTE_APP_ID"
+};
+// ============================================================================
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,GoogleAuthProvider,signInWithPopup,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore,collection,getDocs,doc,setDoc,deleteDoc} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const FBOK=!/^PASTE/.test(firebaseConfig.apiKey);
+const fbApp=FBOK?initializeApp(firebaseConfig):null;const auth=fbApp?getAuth(fbApp):null;const db=fbApp?getFirestore(fbApp):null;
+let UID=null;const seen={tests:new Map(),attempts:new Set(),mistakes:new Set()};const clean=o=>JSON.parse(JSON.stringify(o));
+const fbDoc=(c,id)=>doc(db,'users',UID,c,id);
+const fbPush=(k,v)=>{if(!db||!UID)return;const w=e=>console.warn('Cloud sync:',e);
+if(k==='nta_tests'){Object.entries(v).forEach(([id,t])=>{const j=JSON.stringify(t);if(seen.tests.get(id)!==j){seen.tests.set(id,j);setDoc(fbDoc('tests',id),clean(t)).catch(w)}});[...seen.tests.keys()].forEach(id=>{if(!(id in v)){seen.tests.delete(id);deleteDoc(fbDoc('tests',id)).catch(w)}})}
+else if(k==='nta_hist'){v.forEach(h=>{const id=String(h.id);if(!seen.attempts.has(id)){seen.attempts.add(id);setDoc(fbDoc('attempts',id),clean(h)).catch(w)}})}
+else if(k==='nta_book'){const ks=new Set(v.map(b=>b.key));v.forEach(b=>{if(!seen.mistakes.has(b.key)){seen.mistakes.add(b.key);setDoc(fbDoc('mistakes',b.key),clean(b)).catch(w)}});[...seen.mistakes].forEach(key=>{if(!ks.has(key)){seen.mistakes.delete(key);deleteDoc(fbDoc('mistakes',key)).catch(w)}})}};
+const fbPull=async()=>{const g=async n=>(await getDocs(collection(db,'users',UID,n))).docs;const [t,a,m]=await Promise.all([g('tests'),g('attempts'),g('mistakes')]);const tests={};t.forEach(d=>{tests[d.id]=d.data();seen.tests.set(d.id,JSON.stringify(d.data()))});
+const hist=a.map(d=>{seen.attempts.add(d.id);return d.data()}).sort((x,y)=>x.id-y.id);const book=m.map(d=>{seen.mistakes.add(d.id);return d.data()});return{tests,hist,book}};
+const {useState,useEffect,useRef,useMemo}=React;const html=htm.bind(React.createElement);
+const TYPES=['SCQ','MCQ','NUMERICAL','MATCH'];
+const LS=(()=>{try{localStorage.setItem('_t','1');localStorage.removeItem('_t');return localStorage}catch(e){const m={};return{getItem:k=>(k in m?m[k]:null),setItem:(k,v)=>{m[k]=String(v)},removeItem:k=>{delete m[k]}}}})();
+let NS='guest_';const K=k=>k==='nta_theme'?k:NS+k;
+const ld=(k,d)=>{try{const v=JSON.parse(LS.getItem(K(k)));return v===null||v===undefined?d:v}catch(e){return d}};
+const rm=k=>{try{LS.removeItem(K(k))}catch(e){}};
+const sv=(k,v)=>{try{LS.setItem(K(k),JSON.stringify(v))}catch(e){}if(k==='nta_tests'||k==='nta_hist'||k==='nta_book')fbPush(k,v)};
+const hid=t=>{let h=0;const s=t.title+JSON.stringify(t.subjects);for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return 't'+(h>>>0).toString(36)};
+const DEMO={title:'Demo Test – NTA Player Check',pattern:'JEE Advanced',durationMinutes:10,candidate:'Demo Candidate',subjects:[
+{name:'Physics',sections:[
+{name:'Section A (SCQ)',marking:{correct:3,incorrect:-1},questions:[{type:'SCQ',chapter:'Kinematics',text:'A body is thrown vertically up with speed $u$. Maximum height is:',options:['u^2/g','u^2/(2g)','2u^2/g','u/(2g)'],correct:1,solution:'v^2 = u^2 - 2gh, set v = 0, so h = u^2/(2g).'}]},
+{name:'Section B (Matrix Match)',marking:{correct:4,incorrect:-1},questions:[{type:'MATCH',chapter:'Units & Dimensions',text:'Match each quantity in List-I with its SI unit in List-II.',listI:['P. Force','Q. Energy','R. Power','S. Pressure'],listII:['1. Watt','2. Pascal','3. Newton','4. Joule'],options:['P→3, Q→4, R→1, S→2','P→4, Q→3, R→2, S→1','P→3, Q→1, R→4, S→2','P→1, Q→2, R→3, S→4'],correct:0,solution:'Force=N, Energy=J, Power=W, Pressure=Pa.'}]}]},
+{name:'Chemistry',sections:[{name:'Section A (MCQ)',marking:{correct:4,incorrect:-2,partial:true},questions:[{type:'MCQ',chapter:'Periodic Table',text:'Which of the following are noble gases? (One or more correct)',options:['Neon','Nitrogen','Argon','Oxygen'],correct:[0,2],solution:'Neon and Argon are group 18 noble gases.'}]}]},
+{name:'Mathematics',sections:[{name:'Section A (Numerical)',marking:{correct:4,incorrect:0},questions:[{type:'NUMERICAL',chapter:'Quadratic Equations',text:'If $x^2 - 5x + 6 = 0$, find the sum of the squares of its roots. (Enter value, decimals/negatives allowed)',correct:13,tolerance:0.01,solution:'Roots 2 and 3, so 4 + 9 = 13.'}]}]}]};
+const SCHEMA=`{
+ "title":"string","pattern":"JEE Main" | "JEE Advanced","durationMinutes":180,"candidate":"optional name",
+ "subjects":[{"name":"Physics","sections":[{
+   "name":"Section A (SCQ)",
+   "marking":{"correct":4,"incorrect":-1,"partial":false},   // MCQ Advanced: {"correct":4,"incorrect":-2,"partial":true}
+   "questions":[
+    {"type":"SCQ","chapter":"Topic","text":"Question, math as $x^2$ or \\\\frac{a}{b}","options":["A","B","C","D"],"correct":1,"solution":"steps"},
+    {"type":"MCQ","chapter":"..","text":"..","options":["..",".."],"correct":[0,2],"solution":".."},
+    {"type":"NUMERICAL","chapter":"..","text":"..","correct":-3.5,"tolerance":0.01,"solution":".."},
+    {"type":"MATCH","chapter":"..","text":"..","listI":["P. ..","Q. .."],"listII":["1. ..","2. .."],"options":["P→1, Q→2","P→2, Q→1"],"correct":0,"solution":".."}
+   ]}]}]
+}
+// "correct" for SCQ/MATCH = 0-based option index; MCQ = array of 0-based indexes; NUMERICAL = number.`;
+const PROMPT=`Generate a JEE mock test as ONE valid JSON object in a single \`\`\`json code block, with no text outside it. It must follow this exact schema:\n\n${SCHEMA}\n\nRules: valid JSON only (no comments, no trailing commas, escape backslashes as \\\\). Include detailed step-by-step "solution" for every question and a "chapter" tag.\n\nMy request:\nPattern: [JEE Main / JEE Advanced]\nChapters: [fill in]\nSubjects & sections: [e.g. Physics 20 SCQ + 5 Numerical; or Advanced Paper with SCQ, MCQ, Numerical, Matrix-Match]\nDifficulty: [..]\nDuration: [..] minutes`;
+function validate(t){const e=[];if(!t||typeof t!=='object'||Array.isArray(t))return['Root must be a JSON object'];
+if(!t.title)e.push('"title" is missing');if(!['JEE Main','JEE Advanced'].includes(t.pattern))e.push('"pattern" must be "JEE Main" or "JEE Advanced"');if(!(t.durationMinutes>0))e.push('"durationMinutes" must be a positive number');
+if(!Array.isArray(t.subjects)||!t.subjects.length)e.push('"subjects" must be a non-empty array');else t.subjects.forEach((s,i)=>{const p=`subjects[${i}]`;if(!s.name)e.push(p+'.name is missing');if(!Array.isArray(s.sections)||!s.sections.length)return e.push(p+'.sections must be a non-empty array');
+s.sections.forEach((c,j)=>{const q=`${p}.sections[${j}]`;if(!c.name)e.push(q+'.name is missing');if(!Array.isArray(c.questions)||!c.questions.length)return e.push(q+'.questions must be a non-empty array');
+c.questions.forEach((x,k)=>{const r=`${q}.questions[${k}]`;if(!TYPES.includes(x.type))return e.push(r+'.type must be one of '+TYPES.join(', '));if(!x.text)e.push(r+'.text is missing');
+if(x.type==='NUMERICAL'){if(typeof x.correct!=='number'||isNaN(x.correct))e.push(r+'.correct must be a number')}
+else if(!Array.isArray(x.options)||x.options.length<2)e.push(r+'.options needs at least 2 items');
+else{const ok=v=>Number.isInteger(v)&&v>=0&&v<x.options.length;if(x.type==='MCQ'){if(!(Array.isArray(x.correct)&&x.correct.length&&x.correct.every(ok)))e.push(r+'.correct must be an array of valid 0-based option indexes')}else if(!ok(x.correct))e.push(r+'.correct must be a valid 0-based option index')}
+if(x.type==='MATCH'&&(!Array.isArray(x.listI)||!Array.isArray(x.listII)))e.push(r+'.listI and .listII arrays are required')})})});return e}
+function parseTest(raw){let s=raw.trim().replace(/^```(?:json)?/i,'').replace(/```$/,'').trim();let t;try{t=JSON.parse(s)}catch(x){return{errors:['JSON syntax error: '+x.message]}}const errors=validate(t);return errors.length?{errors}:{test:t}}
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const G={alpha:'α',beta:'β',gamma:'γ',delta:'δ',theta:'θ',lambda:'λ',mu:'μ',pi:'π',sigma:'σ',omega:'ω',Omega:'Ω',Delta:'Δ',epsilon:'ε',phi:'φ',rho:'ρ',tau:'τ',infty:'∞',times:'×',cdot:'·',pm:'±',leq:'≤',geq:'≥',neq:'≠',approx:'≈',int:'∫',sum:'Σ',partial:'∂',to:'→',rightarrow:'→',degree:'°',hbar:'ħ',vec:''};
+function M(s){const src=String(s);if(!window.katex)return M0(src);const kx=(t,d)=>{try{return katex.renderToString(t,{displayMode:d,throwOnError:false})}catch(e){return esc(t)}};
+return src.split(/(\$\$[\s\S]+?\$\$|\$[^$]+?\$)/).map(p=>p.length>3&&p.startsWith('$$')?kx(p.slice(2,-2),true):p.length>2&&p.startsWith('$')?kx(p.slice(1,-1),false):M0(p)).join('')}
+function M0(s){let t=String(s).replace(/\$/g,'').replace(/\\vec\{([^{}]*)\}/g,'$1\u20D7').replace(/\\hat\{([^{}]*)\}/g,'$1\u0302').replace(/\\(?:left|right)/g,'').replace(/\\(?:text|mathrm|mathbf)\{([^{}]*)\}/g,'$1');t=t.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g,'($1)/($2)').replace(/\\sqrt\{([^{}]*)\}/g,'√($1)').replace(/\\([a-zA-Z]+)/g,(m,k)=>G[k]!==undefined?G[k]:m);
+t=esc(t).replace(/\^\{([^{}]*)\}/g,'<sup>$1</sup>').replace(/_\{([^{}]*)\}/g,'<sub>$1</sub>').replace(/\^(-?[A-Za-z0-9]+)/g,'<sup>$1</sup>').replace(/_([A-Za-z0-9]+)/g,'<sub>$1</sub>').replace(/\n/g,'<br>');return t}
+const Mx=({t,tag})=>React.createElement(tag||'span',{dangerouslySetInnerHTML:{__html:M(t)}});
+const fmt=s=>{s=Math.max(0,s);return[Math.floor(s/3600),Math.floor(s/60)%60,s%60].map(v=>String(v).padStart(2,'0')).join(':')};
+const empty=a=>a===null||a===undefined||a===''||(Array.isArray(a)&&!a.length);
+function grade(q,mk,a){mk=mk||{correct:4,incorrect:-1};if(empty(a))return{st:'Unattempted',m:0};let ok;
+if(q.type==='NUMERICAL'){const v=parseFloat(a);ok=!isNaN(v)&&Math.abs(v-q.correct)<=(q.tolerance??0.01)}
+else if(q.type==='MCQ'){const w=a.some(x=>!q.correct.includes(x));if(w)return{st:'Incorrect',m:mk.incorrect??-1};if(a.length===q.correct.length)return{st:'Correct',m:mk.correct};return mk.partial?{st:'Partial',m:a.length}:{st:'Incorrect',m:mk.incorrect??-1}}
+else ok=a===q.correct;return ok?{st:'Correct',m:mk.correct}:{st:'Incorrect',m:mk.incorrect??0}}
+const ansText=(q,a)=>empty(a)?'—':q.type==='NUMERICAL'?String(a):q.type==='MCQ'?a.map(i=>'ABCDEFGH'[i]).join(', '):'ABCDEFGH'[a];
+const corText=q=>q.type==='NUMERICAL'?String(q.correct):q.type==='MCQ'?q.correct.map(i=>'ABCDEFGH'[i]).join(', '):'ABCDEFGH'[q.correct];
+const maxOf=(q,mk)=>(mk||{correct:4}).correct;
+function flatten(t){const f=[];t.subjects.forEach((s,si)=>s.sections.forEach((c,ci)=>c.questions.forEach(q=>f.push({i:f.length,si,ci,sub:s.name,sec:c.name,mk:c.marking,q}))));return f}
+const Modal=({children,onClose})=>html`<div className="mo" onClick=${onClose}><div className="md" onClick=${e=>e.stopPropagation()}>${children}</div></div>`;
+function Legend(){const L=[['s0','Not Visited'],['s1','Not Answered'],['s2','Answered'],['s3','Marked for Review'],['s4','Answered & Marked for Review (considered for evaluation)']];return html`<div className="lg">${L.map(([c,n])=>html`<div key=${c}><span className=${'pq '+c}>${c==='s4'?'':''}</span>${n}</div>`)}</div>`}
+
+function Start({onLoad,customs}){const [sel,setSel]=useState('0');const [strict,setStrict]=useState(true);const [err,setErr]=useState([]);const [manual,setManual]=useState(false);const [txt,setTxt]=useState('');const [msg,setMsg]=useState('');
+const all=[DEMO,...customs];
+const load=raw=>{const r=parseTest(raw);if(r.errors){setErr(r.errors);setManual(true)}else{setErr([]);onLoad(r.test,strict)}};
+const paste=async()=>{try{load(await navigator.clipboard.readText())}catch(e){setErr(['Clipboard access was blocked by the browser. Paste your JSON below or upload a .json file.']);setManual(true)}};
+const copyPrompt=async()=>{try{await navigator.clipboard.writeText(PROMPT);setMsg('Prompt + schema copied! Paste it into any Claude chat.')}catch(e){setManual(true);setTxt(PROMPT);setMsg('Clipboard blocked – select and copy the prompt from the box below.')}};
+const file=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>load(String(r.result));r.readAsText(f)};
+return html`<div className="w"><div className="card"><h1>NTA Test Player Engine</h1><div className="mut">Replica of the NTA computer-based test – JEE Main & JEE Advanced</div></div>
+<div className="card"><button className="btn p big" onClick=${paste}>📋 1-Click Paste from Clipboard & Load Test</button>
+<div className="row" style=${{marginTop:8}}><button className="btn" onClick=${()=>setManual(!manual)}>Paste JSON manually</button><label className="btn">Upload .json<input type="file" accept=".json,application/json" hidden onChange=${file}/></label><button className="btn" onClick=${copyPrompt}>Copy Test Generator Prompt + JSON Schema</button></div>
+${msg&&html`<div className="mut" style=${{marginTop:6}}>${msg}</div>`}
+${manual&&html`<div style=${{marginTop:8}}><textarea rows="8" value=${txt} onChange=${e=>setTxt(e.target.value)} placeholder="Paste test JSON here"></textarea><button className="btn p" style=${{marginTop:6}} onClick=${()=>load(txt)}>Validate & Load</button></div>`}
+${err.length>0&&html`<div className="err"><b>Could not load test:</b><ul>${err.map((x,i)=>html`<li key=${i}>${x}</li>`)}</ul></div>`}</div>
+<div className="card"><h3>Or choose a test</h3><select value=${sel} onChange=${e=>setSel(e.target.value)}>${all.map((t,i)=>html`<option key=${i} value=${i}>${i===0?'Built-in: ':'Custom: '}${t.title}</option>`)}</select>
+<label className="row" style=${{margin:'10px 0'}}><input type="checkbox" checked=${strict} onChange=${e=>setStrict(e.target.checked)}/> <b>Strict Exam Mode (Full-Screen & Tab-Switch Lock)</b></label>
+<button className="btn g" onClick=${()=>onLoad(all[sel],strict)}>Load Selected Test</button></div></div>`}
+
+function Landing({onGuest}){const [mode,setMode]=useState('in');const [em,setEm]=useState('');const [pw,setPw]=useState('');const [err,setErr]=useState('');const [busy,setBusy]=useState(false);
+const run=async f=>{setErr('');setBusy(true);try{await f()}catch(e){setErr(String(e.code||e.message||e).replace('auth/','').replace(/-/g,' '))}setBusy(false)};
+const fs=[['⏱','Authentic NTA CBT engine','5-state palette, keypad, shortcuts, auto-save'],['☁','Cross-device cloud sync','Tests, attempts & mistakes follow your account'],['📊','Deep analytics','Chapter, type & time-trap breakdowns'],['📄','Analysis PDF','Print-ready report with KaTeX solutions'],['📓','Mistake notebook','Bookmark and revise tricky questions'],['🔒','Scheduled windows','Time-lock tests with admin preview']];
+const inp={background:'var(--card)',color:'var(--fg)',border:'1px solid var(--bd)'};
+return html`<div className="min-h-screen" style=${{background:'var(--bg)'}}>
+<header className="text-white px-6 py-14 text-center" style=${{background:'linear-gradient(135deg,#1f5aa6,#0d3a73)'}}><h1 className="text-3xl md:text-5xl font-extrabold">JEE Main & Advanced CBT Portal</h1><p className="mt-3 text-lg opacity-90">Practice on an authentic NTA-style exam interface. Import any test JSON, track every attempt and fix your mistakes.</p></header>
+<div className="max-w-md mx-auto px-4 -mt-8"><div className="card"><h3>${mode==='in'?'Sign In':'Create Account'}</h3>
+${!auth&&html`<div className="err">Firebase is not configured yet – paste your keys into <code>firebaseConfig</code> at the top of the script. Guest mode works offline meanwhile.</div>`}
+<input type="email" placeholder="Email" value=${em} onChange=${e=>setEm(e.target.value)} className="w-full rounded p-2 mb-2" style=${inp}/>
+<input type="password" placeholder="Password (min 6 chars)" value=${pw} onChange=${e=>setPw(e.target.value)} className="w-full rounded p-2 mb-2" style=${inp}/>
+${err&&html`<div className="err">${err}</div>`}
+<button className="btn p big" disabled=${!auth||busy} onClick=${()=>run(()=>mode==='in'?signInWithEmailAndPassword(auth,em,pw):createUserWithEmailAndPassword(auth,em,pw))}>${mode==='in'?'Sign In':'Create Account'}</button>
+<div className="row" style=${{margin:'8px 0'}}><button className="btn" disabled=${!auth||busy} onClick=${()=>run(()=>signInWithPopup(auth,new GoogleAuthProvider()))}>Continue with Google</button><button className="btn" onClick=${()=>setMode(mode==='in'?'up':'in')}>${mode==='in'?'New here? Sign Up':'Have an account? Sign In'}</button></div>
+<button className="btn" style=${{width:'100%'}} onClick=${onGuest}>Continue as Guest (offline, this device only)</button></div></div>
+<div className="max-w-5xl mx-auto px-4 py-6 grid sm:grid-cols-3 gap-3 text-sm">${fs.map(([i,t,d])=>html`<div key=${t} className="card"><div className="text-2xl">${i}</div><b>${t}</b><div className="mut">${d}</div></div>`)}</div></div>`}
+function Nav({view,go,user,onLogout,tog}){const tabs=[['dash','Dashboard'],['import','Import Test'],['hist','Attempt History'],['nb','Mistake Notebook']];
+return html`<nav className="sticky top-0 z-40 flex flex-wrap items-center gap-1 px-3 py-2 text-white" style=${{background:'var(--pri)'}}><b className="text-lg mr-3">📝 JEE CBT Portal</b>${tabs.map(([k,n])=>html`<button key=${k} onClick=${()=>go(k)} className=${'px-3 py-1 rounded text-sm '+(view===k?'bg-white/25 font-bold':'hover:bg-white/10')}>${n}</button>`)}<span className="flex-1"></span><button onClick=${tog} title="Dark / Light" className="px-2 py-1 rounded bg-white/20">🌓</button><span className="text-xs bg-white/20 rounded px-2 py-1 mx-1">${user?(user.email||user.name):'Guest'}</span><button className="px-3 py-1 rounded text-sm bg-white/20" onClick=${onLogout}>Logout</button></nav>`}
+function printReport(res,all,cand){
+const {test,rows,taken,vio}=res;const tot=rows.reduce((a,r)=>a+r.m,0),mx=rows.reduce((a,r)=>a+r.max,0),pos=rows.reduce((a,r)=>a+(r.m>0?r.m:0),0),neg=rows.reduce((a,r)=>a+(r.m<0?-r.m:0),0);
+const at=rows.filter(r=>r.st!=='Unattempted'),okc=rows.filter(r=>r.st==='Correct'||r.st==='Partial').length,acc=at.length?Math.round(okc/at.length*100):0;
+const trap=r=>r.t>150||(r.st==='Incorrect'&&r.t>120);
+const grp=k=>{const m={};rows.forEach(r=>{const g=m[r[k]]=m[r[k]]||{n:0,c:0,a:0,s:0,mx:0,t:0,neg:0};g.n++;g.s+=r.m;g.mx+=r.max;g.t+=r.t;if(r.m<0)g.neg-=r.m;if(r.st!=='Unattempted')g.a++;if(r.st==='Correct'||r.st==='Partial')g.c++});return m};
+const ch=grp('chapter'),ty=grp('type'),cn=Object.keys(ch),ca=n=>ch[n].a?Math.round(ch[n].c/ch[n].a*100):0,pace=test.durationMinutes*60/rows.length;
+const img=(cfg,w,h)=>{try{const c=document.createElement('canvas');c.width=w;c.height=h;const x=new Chart(c,{...cfg,options:{...(cfg.options||{}),animation:false,responsive:false,devicePixelRatio:3}});const u=c.toDataURL('image/png');x.destroy();return `<img src="${u}" width="${w}" height="${h}">`}catch(e){return ''}};
+const cl=['#1f5aa6','#2eaa4a','#e0412f','#9aa5b1'];
+const g1=img({type:'bar',data:{labels:cn,datasets:[{label:'Accuracy %',data:cn.map(ca),backgroundColor:cl[0]},{label:'Score %',data:cn.map(n=>ch[n].mx?Math.max(0,Math.round(ch[n].s/ch[n].mx*100)):0),backgroundColor:cl[1]}]},options:{scales:{y:{min:0,max:100}}}},340,220);
+const g2=img({type:'doughnut',data:{labels:['Correct','Partial','Incorrect','Unattempted'],datasets:[{data:['Correct','Partial','Incorrect','Unattempted'].map(x=>rows.filter(r=>r.st===x).length),backgroundColor:[cl[1],'#f5a623',cl[2],cl[3]]}]}},340,220);
+const g3=img({type:'radar',data:{labels:cn,datasets:[{label:'Accuracy %',data:cn.map(ca),backgroundColor:'rgba(31,90,166,.25)',borderColor:cl[0]}]},options:{scales:{r:{min:0,max:100}}}},340,260);
+const g4=img({type:'bar',data:{labels:cn,datasets:[{label:'Time spent (min)',data:cn.map(n=>+(ch[n].t/60).toFixed(1)),backgroundColor:'#7b3fa0'},{label:'Ideal pace (min)',data:cn.map(n=>+(ch[n].n*pace/60).toFixed(1)),backgroundColor:'#f5a623'}]}},340,260);
+const weak=cn.slice().sort((a,b)=>ca(a)-ca(b)||ch[b].neg-ch[a].neg).slice(0,5);
+const trs=rows.filter(trap);
+const ans=(r,i)=>Array.isArray(r.a)?r.a.includes(i):r.a===i,cor=(q,i)=>Array.isArray(q.correct)?q.correct.includes(i):q.correct===i;
+const sol=r=>{const q=r.q;const o=q.options?q.options.map((t,i)=>{const u=ans(r,i),c=cor(q,i);return `<div style="${c?'background:#d4f5dc;border:1px solid #1c8a3a':u?'background:#fde0dc;border:1px solid #d9391f':'border:1px solid #ddd'};padding:3px 6px;margin:2px 0">${'ABCDEFGH'[i]}. ${M(t)}${u?' <b>← your answer</b>':''}${c?' <b>✓ correct</b>':''}</div>`}).join(''):`<div>Your answer: <b style="color:#d9391f">${esc(ansText(q,r.a))}</b> · Correct: <b style="color:#1c8a3a">${esc(corText(q))}</b></div>`;
+const mt=q.listI?`<table><tr><th>List-I</th><th>List-II</th></tr>${q.listI.map((a,i)=>`<tr><td>${M(a)}</td><td>${M(q.listII[i]||'')}</td></tr>`).join('')}</table>`:'';
+return `<div class="qb"><b>Q${r.n}</b> · ${esc(r.sub)} · ${esc(r.chapter)} · ${r.type} · ${r.st} (${r.m>0?'+':''}${r.m}) · ${r.t}s${trap(r)?' ⏱ time trap':''}<div style="margin:4px 0">${M(q.text)}</div>${mt}${o}<div class="sl"><b>Solution:</b><br>${M(q.solution||'No solution provided.')}</div></div>`};
+const T=(m,h)=>`<table><tr><th>${h}</th><th>Qs</th><th>Score</th><th>Accuracy</th><th>Neg. marks</th><th>Avg time</th></tr>${Object.entries(m).map(([n,g])=>`<tr><td>${esc(n)}</td><td>${g.n}</td><td>${g.s}/${g.mx}</td><td>${g.a?Math.round(g.c/g.a*100):0}%</td><td>${g.neg}</td><td>${Math.round(g.t/g.n)}s</td></tr>`).join('')}</table>`;
+const dt=new Date(res.date||Date.now());
+const root=document.createElement('div');root.id='printRoot';
+root.innerHTML=`<h1>${esc(test.title)} – Complete Analysis</h1><div>${esc(test.pattern)} · Candidate: <b>${esc(cand)}</b> · ${dt.toLocaleString()} · Attempt #${res.no||1}</div>
+<h2>Executive Scorecard</h2><div class="k4"><div><b>${tot} / ${mx}</b>Total score</div><div><b>${mx?Math.round(tot/mx*1000)/10:0}%</b>Percentage</div><div><b>${acc}%</b>Accuracy</div><div><b>${fmt(taken)}</b>Time taken</div><div><b style="color:#1c8a3a">+${pos}</b>Positive marks</div><div><b style="color:#d9391f">−${neg}</b>Marks lost (negative)</div><div><b>${at.length}/${rows.length}</b>Attempted</div><div><b>${vio||0}</b>Proctor violations</div></div>
+<h2>Visual Performance</h2><div class="cg">${g1}${g2}${g3}${g4}</div>
+<h2>Weak Topics & Diagnostics</h2><b>Weakest chapters (lowest accuracy / most negatives)</b><ol>${weak.map(n=>`<li><b>${esc(n)}</b>: accuracy ${ca(n)}%, negative marks ${ch[n].neg}, score ${ch[n].s}/${ch[n].mx}</li>`).join('')}</ol>
+<b>Time-trap questions (&gt;2.5 min, or wrong after &gt;2 min):</b> ${trs.length?trs.map(r=>`Q${r.n} (${r.t}s, ${r.st})`).join(', '):'none'}
+<h2>Chapter-wise Breakdown</h2>${T(ch,'Chapter')}<h2>Question-type Breakdown</h2>${T(ty,'Type')}
+<h2>Question-by-Question Summary</h2><table><tr><th>Q</th><th>Chapter</th><th>Type</th><th>Status</th><th>Your answer</th><th>Correct</th><th>Marks</th><th>Time</th></tr>${rows.map(r=>`<tr><td>${r.n}</td><td>${esc(r.chapter)}</td><td>${r.type}</td><td>${r.st}</td><td>${esc(ansText(r.q,r.a))}</td><td>${esc(corText(r.q))}</td><td>${r.m}</td><td>${r.t}s</td></tr>`).join('')}</table>
+<h2>Detailed Solutions – ${all?'All Questions':'Incorrect & Unattempted'}</h2>${rows.filter(r=>all||r.st==='Incorrect'||r.st==='Unattempted').map(sol).join('')||'<p>Nothing to show – all questions correct!</p>'}`;
+document.body.appendChild(root);const done=()=>{root.remove();window.removeEventListener('afterprint',done)};window.addEventListener('afterprint',done);setTimeout(()=>window.print(),500)}
+function Home(p){const [sch,setSch]=useState({s:'',e:''});const [bk,setBk]=useState('');const [note,setNote]=useState('');const [nbOpen,setNbOpen]=useState(false);const [book,setBook]=useState(()=>ld('nta_book',[]));const [dl,setDl]=useState('');
+const onLoad=(t,s)=>{let w=null;if(sch.s&&sch.e){w={start:sch.s+':00+05:30',end:sch.e+':00+05:30'};if(!(Date.parse(w.end)>Date.parse(w.start))){setNote('Deactivation End must be after Activation Start.');return}}else if(sch.s||sch.e){setNote('Set both Activation Start and Deactivation End, or leave both empty.');return}setNote('');p.onLoad(w?{...t,window:w}:t,s)};
+const exp=()=>{const b=p.backup();setBk(b);try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([b],{type:'application/json'}));a.download='nta-backup.json';a.click()}catch(e){}try{navigator.clipboard.writeText(b)}catch(e){}setNote('Backup generated (also copied to clipboard). If no file downloaded, save the text from the box below as a .json file.')};
+const imp=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>setNote(p.restore(String(r.result)));r.readAsText(f)};
+const rows=Object.entries(p.tests);const dsp=v=>({display:p.view===v?'block':'none'});
+return html`<div>
+${p.view==='dash'&&p.sess&&p.tests[p.sess.tid]&&html`<div className="w" style=${{paddingBottom:0}}><div className="card" style=${{borderColor:'#f5a623'}}><b>Unfinished test found:</b> ${p.tests[p.sess.tid].title}<div className="row" style=${{marginTop:6}}><button className="btn g" onClick=${p.resume}>Resume Test</button><button className="btn" onClick=${p.discard}>Discard</button></div></div></div>`}
+<div style=${dsp('import')}><${Start} onLoad=${onLoad} customs=${Object.values(p.tests).filter(t=>t.title!==DEMO.title)}/></div>
+<div className="w" style=${{paddingTop:0}}>
+<div style=${dsp('import')}><div className="card"><h3>⏱ Optional Time-Lock Scheduler (IST)</h3><div className="mut">Applies to the next test you load; leave empty for no lock. Use the faint “⚙ admin” toggle on the instructions screen to preview anytime.</div><div className="row" style=${{marginTop:6}}><label>Activation Start<br/><input type="datetime-local" value=${sch.s} onChange=${e=>setSch({...sch,s:e.target.value})} style=${{width:'auto'}}/></label><label>Deactivation End<br/><input type="datetime-local" value=${sch.e} onChange=${e=>setSch({...sch,e:e.target.value})} style=${{width:'auto'}}/></label><button className="btn" onClick=${()=>setSch({s:'',e:''})}>Clear</button></div></div></div>
+${note&&html`<div className="err">${note}</div>`}
+<div style=${dsp('dash')}><div className="card"><h3>My Tests & History</h3>${rows.length?html`<div className="ov"><table><thead><tr><th>Test</th><th>Best</th><th>Attempts</th><th>Last attempted</th><th>Actions</th></tr></thead><tbody>${rows.map(([id,t])=>{const a=p.hist.filter(h=>h.tid===id);const best=a.length?Math.max(...a.map(h=>h.total)):null;const last=a[a.length-1];return html`<tr key=${id}><td><b>${t.title}</b><br/><span className="mut">${t.pattern} · ${t.durationMinutes} min${t.window?' · scheduled':''}</span></td><td>${best===null?'—':best+'/'+last.max}</td><td>${a.length}</td><td>${last?new Date(last.date).toLocaleString():'—'}</td><td><div className="row"><button className="btn p" onClick=${()=>p.openTest(id)}>${a.length?'Reattempt Test':'Start Test'}</button>${last&&html`<button className="btn" onClick=${()=>p.review(last)}>Review Solutions</button><button className="btn" onClick=${()=>p.pdf(last)}>📄 PDF</button>`}<button className="btn" onClick=${()=>{if(dl===id){p.delTest(id);setDl('')}else setDl(id)}}>${dl===id?'Confirm delete?':'🗑'}</button></div>${a.length>1&&html`<div className="row" style=${{marginTop:4}}>${a.map((h,i)=>html`<button key=${h.id} className="btn" style=${{padding:'2px 6px',fontSize:11}} title=${new Date(h.date).toLocaleString()} onClick=${()=>p.review(h)}>#${i+1}: ${h.total}</button>`)}</div>`}</td></tr>`})}</tbody></table></div>`:html`<div className="mut">No saved tests yet. Load one above – it is saved automatically.</div>`}</div>
+<div className="card"><h3>Backup & Notebook</h3><div className="row"><button className="btn" onClick=${exp}>Export Backup (.json)</button><label className="btn">Import Backup<input type="file" accept=".json,application/json" hidden onChange=${imp}/></label><button className="btn" onClick=${()=>p.go('nb')}>📓 Mistake Notebook (${book.length})</button></div>
+${bk&&html`<div style=${{marginTop:6}}><textarea rows="4" value=${bk} onChange=${e=>setBk(e.target.value)}></textarea><button className="btn" style=${{marginTop:4}} onClick=${()=>setNote(p.restore(bk))}>Import from box</button></div>`}</div></div></div>
+${p.view==='hist'&&html`<div className="w"><div className="card"><h3>Attempt History</h3>${p.hist.length?html`<div className="ov"><table><thead><tr><th>Date</th><th>Test</th><th>#</th><th>Score</th><th>Accuracy</th><th>Time</th><th></th></tr></thead><tbody>${[...p.hist].reverse().map(h=>html`<tr key=${h.id}><td>${new Date(h.date).toLocaleString()}</td><td>${h.title}</td><td>${p.hist.filter(x=>x.tid===h.tid&&x.id<=h.id).length}</td><td>${h.total}/${h.max}</td><td>${h.acc}%</td><td>${fmt(h.taken)}</td><td><div className="row"><button className="btn" onClick=${()=>p.review(h)}>Review Solutions</button><button className="btn p" onClick=${()=>p.pdf(h)}>📄 Analysis PDF</button></div></td></tr>`)}</tbody></table></div>`:html`<div className="mut">No attempts yet.</div>`}</div></div>`}
+${p.view==='nb'&&html`<div className="w"><h3>Mistake Notebook</h3>${book.length?book.map(b=>html`<div key=${b.key} className="card"><b>${b.title} · Q${b.n} · ${b.chapter}</b><${Mx} tag="div" t=${b.q.text}/>${b.q.listI&&html`<div className="mut"><${Mx} t=${b.q.listI.join(' | ')}/> ⇄ <${Mx} t=${b.q.listII.join(' | ')}/></div>`}${b.q.options&&html`<ol type="A">${b.q.options.map((o,i)=>html`<li key=${i}><${Mx} t=${o}/></li>`)}</ol>`}<div><b>Correct:</b> ${corText(b.q)}</div><div><b>Solution:</b> <${Mx} t=${b.q.solution||'—'}/></div><button className="btn" style=${{marginTop:6}} onClick=${()=>{const nb=book.filter(x=>x.key!==b.key);setBook(nb);sv('nta_book',nb)}}>Remove</button></div>`):html`<div className="mut">Empty. Use “☆ Notebook” in a report to save tricky questions.</div>`}</div>`}
+</div>`}
+function Instr({test,onBegin,onBack}){const [ok,setOk]=useState(false);const win=test.window;const [now,setNow]=useState(Date.now());const [bp,setBp]=useState(false);useEffect(()=>{const id=setInterval(()=>setNow(Date.now()),1000);return()=>clearInterval(id)},[]);const wst=win?Date.parse(win.start):0,wen=win?Date.parse(win.end):Infinity;const phase=!win||bp?'open':now<wst?'before':now>wen?'closed':'open';const locked=phase!=='open';const ist=t=>new Date(t).toLocaleString('en-IN',{timeZone:'Asia/Kolkata'});const f=useMemo(()=>flatten(test),[test]);const total=f.reduce((a,x)=>a+maxOf(x.q,x.mk),0);
+return html`<div className="w"><div className="card"><h2>${test.title}</h2>${win&&html`<div className=${phase==='closed'?'err':'card'} style=${{margin:'8px 0'}}>${phase==='before'?html`<b>Test opens in <span className="tm">${fmt(Math.floor((wst-now)/1000))}</span></b>`:phase==='closed'?html`<b>Test Window Closed.</b>`:html`<b>Test window is open${bp?' (admin preview bypass)':''}.</b>`}<div className="mut">Window: ${ist(wst)} – ${ist(wen)} IST (checked against your system clock)</div></div>`}<span title="Admin/Preview bypass" onClick=${()=>setBp(!bp)} style=${{position:'fixed',right:8,bottom:6,opacity:.25,cursor:'pointer',fontSize:11,zIndex:5}}>⚙ admin${bp?' ✓':''}</span><table><tbody><tr><th>Pattern</th><td>${test.pattern}</td><th>Duration</th><td>${test.durationMinutes} min</td></tr><tr><th>Questions</th><td>${f.length}</td><th>Total Marks</th><td>${total}</td></tr></tbody></table>
+<h3>Question Status Legend</h3><${Legend}/><h3>Section-wise Marking Scheme</h3><div className="ov"><table><thead><tr><th>Subject</th><th>Section</th><th>Types</th><th>Correct</th><th>Wrong</th><th>Partial</th></tr></thead><tbody>
+${test.subjects.flatMap(s=>s.sections.map((c,j)=>{const mk=c.marking||{correct:4,incorrect:-1};return html`<tr key=${s.name+j}><td>${s.name}</td><td>${c.name}</td><td>${[...new Set(c.questions.map(q=>q.type))].join(', ')}</td><td>+${mk.correct}</td><td>${mk.incorrect??0}</td><td>${mk.partial?'+1 per correct option (no wrong option)':'None'}</td></tr>`}))}</tbody></table></div>
+<ul><li>The countdown timer shows remaining time; the test auto-submits at 00:00:00.</li><li>Use Save & Next to record answers. Questions marked for review with an answer are still evaluated.</li><li>Numerical answers: use the on-screen keypad (decimals and negatives allowed).</li></ul>
+<label className="row"><input type="checkbox" checked=${ok} onChange=${e=>setOk(e.target.checked)}/> I have read all instructions and am ready to begin.</label>
+<div className="row" style=${{marginTop:10}}><button className="btn" onClick=${onBack}>Back</button><button className="btn p" disabled=${!ok||locked} onClick=${onBegin}>I am ready to begin</button></div></div></div>`}
+
+function Exam({test,strict,onFinish,tid,init}){const f=useMemo(()=>flatten(test),[test]);const [cur,setCur]=useState(init?init.cur:0);const [resp,setResp]=useState(init?init.resp:{0:{a:null,st:1}});const endAt=useRef(init?init.endAt:Date.now()+test.durationMinutes*60000);const [left,setLeft]=useState(Math.max(0,Math.round((endAt.current-Date.now())/1000)));
+const [vio,setVio]=useState(init?init.vio:0);const [warn,setWarn]=useState('');const [modal,setModal]=useState('');const [pad,setPad]=useState('');
+const times=useRef(init?init.times:{});const curR=useRef(0);curR.current=cur;const done=useRef(false);const vioR=useRef(0);vioR.current=vio;const respR=useRef(resp);respR.current=resp;const leftR=useRef(left);leftR.current=left;
+const fin=useRef();fin.current=()=>{if(done.current)return;done.current=true;rm('nta_sess');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+const rows=f.map(x=>{const r=respR.current[x.i]||{a:null,st:0};const g=grade(x.q,x.mk,r.a);return{n:x.i+1,sub:x.sub,sec:x.sec,q:x.q,chapter:x.q.chapter||'—',type:x.q.type,a:r.a,st:g.st,m:g.m,max:maxOf(x.q,x.mk),t:times.current[x.i]||0,mr:r.st===3||r.st===4}});
+onFinish({test,rows,taken:test.durationMinutes*60-leftR.current,vio:vioR.current})};
+useEffect(()=>{const id=setInterval(()=>{times.current[curR.current]=(times.current[curR.current]||0)+1;setLeft(Math.max(0,Math.round((endAt.current-Date.now())/1000)))},1000);return()=>clearInterval(id)},[]);
+useEffect(()=>{if(left<=0)fin.current()},[left]);
+const [drawer,setDrawer]=useState(false);const [low,setLow]=useState('');const kh=useRef();const modR=useRef('');
+useEffect(()=>{if(left===300||left===60){setLow(left===300?'⏰ Only 5 minutes remaining!':'⚠ Only 1 minute remaining!');setTimeout(()=>setLow(''),7000)}},[left]);
+useEffect(()=>{const s2=()=>{if(!done.current)sv('nta_sess',{tid,endAt:endAt.current,resp:respR.current,times:times.current,cur:curR.current,vio:vioR.current,strict})};s2();const id=setInterval(s2,3000);window.addEventListener('beforeunload',s2);return()=>{clearInterval(id);window.removeEventListener('beforeunload',s2)}},[resp,cur,vio]);
+useEffect(()=>{const h=e=>kh.current&&kh.current(e);window.addEventListener('keydown',h);return()=>window.removeEventListener('keydown',h)},[]);
+useEffect(()=>{if(vio>=3)fin.current()},[vio]);
+useEffect(()=>{if(!strict)return;let last=0;const v=w=>{const n=Date.now();if(n-last<1500||done.current)return;last=n;setVio(x=>x+1);setWarn(w)};
+const a=()=>document.hidden&&v('Tab switch / window minimize detected');const b=()=>v('Window lost focus');const c=()=>!document.fullscreenElement&&v('Exited full-screen mode');
+document.addEventListener('visibilitychange',a);window.addEventListener('blur',b);document.addEventListener('fullscreenchange',c);
+return()=>{document.removeEventListener('visibilitychange',a);window.removeEventListener('blur',b);document.removeEventListener('fullscreenchange',c)}},[]);
+const x=f[cur];const q=x.q;const r=resp[cur]||{a:null,st:1};
+const go=i=>{if(i<0||i>=f.length)return;setDrawer(false);setCur(i);setResp(p=>p[i]?p:{...p,[i]:{a:null,st:1}})};
+const setA=a=>setResp(p=>({...p,[cur]:{...(p[cur]||{st:1}),a}}));
+const act=(k)=>{const has=!empty(r.a);if(k==='clear'){setResp(p=>({...p,[cur]:{a:null,st:1}}));return}
+const st=k==='save'?(has?2:1):(has?4:3);setResp(p=>({...p,[cur]:{...r,st}}));go(cur+1<f.length?cur+1:cur)};
+const stOf=i=>(resp[i]?resp[i].st:0);const cnt=[0,1,2,3,4].map(s=>f.reduce((a,y)=>a+(stOf(y.i)===s?1:0),0));
+const subs=test.subjects;const secs=subs[x.si].sections;
+const firstOf=(si,ci)=>{const y=f.find(z=>z.si===si&&(ci===undefined||z.ci===ci));return y?y.i:0};
+const key=k=>{let v=String(r.a??'');if(k==='⌫')v=v.slice(0,-1);else if(k==='C')v='';else if(k==='-'){v=v.startsWith('-')?v.slice(1):'-'+v}else if(k==='.'){if(!v.includes('.'))v+=v===''||v==='-'?'0.':'.'}else v+=k;setA(v===''?null:v)};
+const exp=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});
+const att=f.filter(y=>!empty((resp[y.i]||{}).a)).length;
+modR.current=modal;
+kh.current=e=>{if(modR.current||warn||e.ctrlKey||e.metaKey||e.altKey)return;const tg=e.target.tagName;if((tg==='INPUT'&&e.target.type==='text')||tg==='TEXTAREA'||tg==='SELECT')return;const k=e.key;
+if(k==='Enter'){e.preventDefault();act('save');return}
+if(q.type==='NUMERICAL'){if(/^[0-9.-]$/.test(k))key(k);else if(k==='Backspace')key('⌫');else if(k==='Delete')key('C');return}
+const i=/^[1-4]$/.test(k)?+k-1:/^[a-dA-D]$/.test(k)?'abcd'.indexOf(k.toLowerCase()):-1;if(i<0||i>=q.options.length)return;
+if(q.type==='MCQ'){const on=(r.a||[]).includes(i);setA(on?r.a.filter(v=>v!==i):[...(r.a||[]),i].sort())}else setA(i)};
+return html`<div>
+<div className="hd"><div className="row"><span style=${{background:'#fff',color:'#1f5aa6',borderRadius:'50%',width:30,height:30,display:'inline-flex',alignItems:'center',justifyContent:'center',fontWeight:700}}>${(test.candidate||'C')[0]}</span><div><b>${test.candidate||'Candidate'}</b><div style=${{fontSize:11}}>${test.title}</div></div></div>
+<div className="row">${strict&&html`<span style=${{background:vio?'#d9391f':'#0d3a73',padding:'3px 8px',borderRadius:4,fontSize:12}}>Tab Warnings: ${vio} / 3</span>`}<span>Time Left:</span><span className=${'tm'+(left<=300?' red':'')}>${fmt(left)}</span></div></div>
+<div className="tabs">${subs.map((s,i)=>html`<div key=${i} className=${'tab'+(i===x.si?' on':'')} onClick=${()=>go(firstOf(i))}>${s.name}</div>`)}</div>
+<div className="tabs sub">${secs.map((c,i)=>html`<div key=${i} className=${'tab'+(i===x.ci?' on':'')} onClick=${()=>go(firstOf(x.si,i))}>${c.name}</div>`)}</div>
+<button className="btn p pbtn" onClick=${()=>setDrawer(!drawer)}>☰ Palette</button><div className="ex"><div><div className="card qa"><div className="row" style=${{justifyContent:'space-between'}}><b>Question ${x.i+1}</b><span className="mut">${q.type} · +${maxOf(q,x.mk)} / ${(x.mk||{incorrect:-1}).incorrect??0}</span></div><hr/>
+<${Mx} tag="div" t=${q.text}/>
+${q.type==='MATCH'&&html`<table className="mt"><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody>${q.listI.map((a,i)=>html`<tr key=${i}><td><${Mx} t=${a}/></td><td><${Mx} t=${q.listII[i]||''}/></td></tr>`)}</tbody></table>`}
+${(q.type==='SCQ'||q.type==='MATCH')&&q.options.map((o,i)=>html`<label key=${i} className=${'opt'+(r.a===i?' on':'')}><input type="radio" checked=${r.a===i} onChange=${()=>setA(i)}/><span>${'ABCD'[i]}. <${Mx} t=${o}/></span></label>`)}
+${q.type==='MCQ'&&q.options.map((o,i)=>{const on=(r.a||[]).includes(i);return html`<label key=${i} className=${'opt'+(on?' on':'')}><input type="checkbox" checked=${on} onChange=${()=>setA(on?r.a.filter(v=>v!==i):[...(r.a||[]),i].sort())}/><span>${'ABCD'[i]}. <${Mx} t=${o}/></span></label>`})}
+${q.type==='NUMERICAL'&&html`<div style=${{maxWidth:240}}><input type="text" readOnly value=${r.a??''} placeholder="Answer" style=${{fontSize:18}}/><div className="kp">${['7','8','9','4','5','6','1','2','3','0','.','-'].map(k=>html`<button key=${k} className="btn" onClick=${()=>key(k)}>${k}</button>`)}<button className="btn" onClick=${()=>key('⌫')}>⌫</button><button className="btn" onClick=${()=>key('C')}>Clear</button></div></div>`}</div>
+<div className="row"><button className="btn g" onClick=${()=>act('save')}>Save & Next</button><button className="btn" onClick=${()=>act('clear')}>Clear Response</button><button className="btn pu" onClick=${()=>act('savemark')}>Save & Mark for Review</button><button className="btn pu" onClick=${()=>act('mark')}>Mark for Review & Next</button></div>
+<div className="row" style=${{marginTop:8}}><button className="btn" onClick=${()=>go(cur-1)}>← Back</button><button className="btn" onClick=${()=>go(cur+1)}>Next →</button></div></div>
+<div className=${'sb'+(drawer?' open':'')}><div className="card"><div className="row" style=${{marginBottom:8}}><button className="btn" onClick=${()=>setModal('qp')}>Question Paper</button><button className="btn" onClick=${()=>setModal('pad')}>Rough Pad</button><button className="btn" onClick=${()=>setModal('ins')}>Marking Scheme</button><button className="btn" onClick=${exp}>Full-screen</button></div>
+<div className="lg" style=${{marginBottom:8}}>${[['s2','Answered'],['s1','Not Answered'],['s0','Not Visited'],['s3','Marked'],['s4','Ans & Marked']].map(([c,n],i)=>html`<div key=${c}><span className=${'pq '+c}>${[cnt[2],cnt[1],cnt[0],cnt[3],cnt[4]][i]}</span>${n}</div>`)}</div>
+<b>${x.sub} · ${x.sec}</b><div className="pal">${f.filter(y=>y.si===x.si).map(y=>html`<span key=${y.i} className=${'pq s'+stOf(y.i)+(y.i===cur?' cur':'')} onClick=${()=>go(y.i)}>${y.i+1}</span>`)}</div>
+<button className="btn r big" style=${{marginTop:8}} onClick=${()=>setModal('sub')}>Submit Test</button></div></div></div>
+${low&&html`<div className="err" style=${{position:'fixed',top:'calc(env(safe-area-inset-top,0px) + 8px)',left:'50%',transform:'translateX(-50%)',zIndex:60,fontWeight:700,fontSize:16}}>${low}</div>`}${warn&&html`<${Modal} onClose=${()=>{}}><h2 style=${{color:'#d9391f'}}>⚠ Proctoring Violation</h2><p><b>${warn}.</b> Violation ${vio} of 3 recorded. The test will be auto-submitted on the 3rd violation.</p><button className="btn r" onClick=${()=>{setWarn('');if(strict&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{})}}>Return to Test</button><//>`}
+${modal==='ins'&&html`<${Modal} onClose=${()=>setModal('')}><h3>Marking Scheme & Instructions</h3><table><thead><tr><th>Subject</th><th>Section</th><th>Correct</th><th>Wrong</th><th>Partial</th></tr></thead><tbody>${test.subjects.flatMap(s=>s.sections.map((c,j)=>{const mk=c.marking||{correct:4,incorrect:-1};return html`<tr key=${s.name+j}><td>${s.name}</td><td>${c.name}</td><td>+${mk.correct}</td><td>${mk.incorrect??0}</td><td>${mk.partial?'Yes':'No'}</td></tr>`}))}</tbody></table><ul><li>Shortcuts: 1–4 or A–D select options, Enter = Save & Next; numerical: type digits, ., -, Backspace.</li><li>Answered & Marked for Review questions are evaluated.</li><li>Progress auto-saves; refreshing the page resumes this test.</li></ul><button className="btn" onClick=${()=>setModal('')}>Close</button><//>`}
+${modal==='qp'&&html`<${Modal} onClose=${()=>setModal('')}><h3>Question Paper</h3>${f.map(y=>html`<div key=${y.i} style=${{marginBottom:10}}><b>Q${y.i+1}. [${y.sub}]</b> <${Mx} t=${y.q.text}/>${y.q.listI&&html`<div className="mut"><${Mx} t=${y.q.listI.join(' | ')}/> ⇄ <${Mx} t=${y.q.listII.join(' | ')}/></div>`}${y.q.options&&html`<ol type="A">${y.q.options.map((o,i)=>html`<li key=${i}><${Mx} t=${o}/></li>`)}</ol>`}</div>`)}<button className="btn" onClick=${()=>setModal('')}>Close</button><//>`}
+${modal==='pad'&&html`<${Modal} onClose=${()=>setModal('')}><h3>Rough Pad</h3><textarea rows="12" value=${pad} onChange=${e=>setPad(e.target.value)} placeholder="Scratch work (not saved after test)"></textarea><button className="btn" style=${{marginTop:8}} onClick=${()=>setModal('')}>Close</button><//>`}
+${modal==='sub'&&html`<${Modal} onClose=${()=>setModal('')}><h3>Submit Test?</h3><table><tbody><tr><th>Total</th><td>${f.length}</td></tr><tr><th>Attempted</th><td>${att}</td></tr><tr><th>Unattempted</th><td>${f.length-att}</td></tr><tr><th>Marked for Review</th><td>${cnt[3]+cnt[4]}</td></tr></tbody></table><p>You cannot change answers after submitting.</p><div className="row"><button className="btn" onClick=${()=>setModal('')}>Go Back</button><button className="btn r" onClick=${()=>fin.current()}>Yes, Submit</button></div><//>`}
+</div>`}
+
+function Bars({title,data,colors,names,unit}){const mx=Math.max(1,...data.flatMap(d=>d.v));const W=Math.max(300,data.length*110);
+return html`<div className="card ov"><b>${title}</b><svg viewBox=${`0 0 ${W} 190`} style=${{width:'100%',maxWidth:W,minWidth:280}}>${data.map((d,i)=>{const bw=Math.min(28,80/d.v.length);return html`<g key=${i}>${d.v.map((v,j)=>{const h=Math.max(0,v/mx*120);const xx=i*110+25+j*(bw+4);return html`<g key=${j}><rect x=${xx} y=${140-h} width=${bw} height=${h} fill=${colors[j]} rx="2"/><text x=${xx+bw/2} y=${136-h} fontSize="10" textAnchor="middle" fill="currentColor">${Math.round(v*10)/10}</text></g>`})}<text x=${i*110+25+(d.v.length*(bw+4))/2} y="158" fontSize="11" textAnchor="middle" fill="currentColor">${d.l}</text></g>`})}
+<line x1="10" y1="140" x2=${W} y2="140" stroke="currentColor" opacity=".3"/></svg><div className="row" style=${{fontSize:12}}>${names.map((n,j)=>html`<span key=${j}><span style=${{display:'inline-block',width:10,height:10,background:colors[j],marginRight:4}}></span>${n}</span>`)}${unit&&html`<span className="mut">(${unit})</span>`}</div></div>`}
+
+function Report({res,onRetake,onHome,onPdf}){const {test,rows,taken,vio}=res;const [fs,setFs]=useState('All');const [ft,setFt]=useState('All');const [open,setOpen]=useState({});
+const total=rows.reduce((a,r)=>a+r.m,0);const max=rows.reduce((a,r)=>a+r.max,0);const att=rows.filter(r=>r.st!=='Unattempted');const cor=rows.filter(r=>r.st==='Correct').length;const inc=rows.filter(r=>r.st==='Incorrect').length;const par=rows.filter(r=>r.st==='Partial').length;
+const acc=att.length?Math.round((cor+par)/att.length*100):0;const rate=Math.round(att.length/rows.length*100);const fr=max?total/max:0;
+const band=fr>=.85?'99+ percentile':fr>=.7?'95 – 99':fr>=.5?'85 – 95':fr>=.35?'70 – 85':fr>=.2?'50 – 70':'Below 50';
+const subs=test.subjects.map(s=>s.name);const by=subs.map(s=>{const R=rows.filter(r=>r.sub===s);const a=R.filter(r=>r.st!=='Unattempted');return{l:s,score:R.reduce((z,r)=>z+r.m,0),acc:a.length?(R.filter(r=>r.st==='Correct'||r.st==='Partial').length/a.length*100):0,t:R.reduce((z,r)=>z+r.t,0),n:R.length,c:R.filter(r=>r.st==='Correct').length,i:R.filter(r=>r.st==='Incorrect').length,u:R.filter(r=>r.st==='Unattempted').length}});
+const trap=r=>r.t>150||(r.st==='Incorrect'&&r.t>120);const [allSol,setAllSol]=useState(false);
+const [bk,setBk]=useState(()=>ld('nta_book',[]));const bkey=r=>res.tid+'-'+r.n;const isb=r=>bk.some(b=>b.key===bkey(r));
+const bm=r=>{const nb=isb(r)?bk.filter(b=>b.key!==bkey(r)):[...bk,{key:bkey(r),title:test.title,n:r.n,sub:r.sub,chapter:r.chapter,q:r.q}];setBk(nb);sv('nta_book',nb)};
+const agg=k=>{const m={};rows.forEach(r=>{const g=m[r[k]]=m[r[k]]||{n:0,c:0,a:0,s:0,t:0,mx:0};g.n++;g.s+=r.m;g.mx+=r.max;g.t+=r.t;if(r.st!=='Unattempted')g.a++;if(r.st==='Correct'||r.st==='Partial')g.c++});return Object.entries(m)};
+const AT=k=>html`<div className="ov"><table><thead><tr><th>${k==='type'?'Type':'Chapter'}</th><th>Qs</th><th>Score</th><th>Accuracy</th><th>Avg time</th></tr></thead><tbody>${agg(k).map(([n,g])=>html`<tr key=${n}><td>${n}</td><td>${g.n}</td><td>${g.s}/${g.mx}</td><td>${g.a?Math.round(g.c/g.a*100)+'%':'—'}</td><td>${Math.round(g.t/g.n)}s</td></tr>`)}</tbody></table></div>`;
+const shown=rows.filter(r=>(fs==='All'||r.sub===fs)&&(ft==='All'||(ft==='Marked for Review'?r.mr:ft==='Slow (>2 min)'?r.t>120:ft==='Time Traps'?trap(r):r.st===ft)));
+const dl=()=>{const h=`<html><body style="font-family:Arial"><h1>${esc(test.title)} – Scorecard</h1><p>Score ${total}/${max} · Accuracy ${acc}% · Attempt ${rate}% · Time ${fmt(taken)} · Violations ${vio}</p><table border=1 cellpadding=5 style="border-collapse:collapse"><tr><th>Q</th><th>Subject</th><th>Chapter</th><th>Type</th><th>Yours</th><th>Correct</th><th>Marks</th><th>Time(s)</th><th>Solution</th></tr>${rows.map(r=>`<tr><td>${r.n}</td><td>${esc(r.sub)}</td><td>${esc(r.chapter)}</td><td>${r.type}</td><td>${esc(ansText(r.q,r.a))}</td><td>${esc(corText(r.q))}</td><td>${r.m}</td><td>${r.t}</td><td>${esc(r.q.solution||'')}</td></tr>`).join('')}</table></body></html>`;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([h],{type:'text/html'}));a.download='scorecard.html';a.click()};
+return html`<div className="w"><div className="card"><h2>Test Report – ${test.title}</h2>${vio>=3&&html`<div className="err">Test was auto-submitted due to 3 proctoring violations.</div>`}
+<div className="sc"><div><b>${total}/${max}</b>Total Score</div><div><b>${acc}%</b>Accuracy</div><div><b>${rate}%</b>Attempt Rate</div><div><b>${fmt(taken)}</b>Time Taken</div><div><b>${band}</b>Estimated Percentile Band</div><div><b>${vio}</b>Tab-Switch Violations</div></div>
+<div className="row" style=${{marginTop:10}}><button className="btn p" onClick=${onRetake}>Reattempt Test</button><button className="btn p" onClick=${()=>onPdf(allSol)}>📄 Download Complete Analysis PDF</button><label className="row mut"><input type="checkbox" checked=${allSol} onChange=${e=>setAllSol(e.target.checked)}/> include all questions</label><button className="btn" onClick=${dl}>Download HTML</button><button className="btn" onClick=${onHome}>Home</button></div></div>
+<${Bars} title="Subject-wise Score & Accuracy %" data=${by.map(b=>({l:b.l,v:[Math.max(0,b.score),b.acc]}))} colors=${['#1f5aa6','#2eaa4a']} names=${['Score','Accuracy %']}/>
+<${Bars} title="Question Outcomes" data=${by.map(b=>({l:b.l,v:[b.c,b.i,b.u]})).concat([{l:'Total',v:[cor,inc,rows.length-att.length]}])} colors=${['#2eaa4a','#e0412f','#9aa5b1']} names=${['Correct','Incorrect','Unattempted']}/>
+<${Bars} title="Time Analysis" data=${by.map(b=>({l:b.l,v:[b.t/60,b.n?b.t/b.n:0]}))} colors=${['#7b3fa0','#f5a623']} names=${['Minutes spent','Avg sec / question']}/>
+<div className="card"><h3>Chapter-wise Breakdown</h3>${AT('chapter')}<h3>Question-type Breakdown</h3>${AT('type')}<div className="mut" style=${{marginTop:6}}>⏱ Time Traps (>2.5 min, or wrong after >2 min): ${rows.filter(trap).map(r=>'Q'+r.n).join(', ')||'none'}</div></div>
+<div className="card"><div className="row"><select style=${{width:'auto'}} value=${fs} onChange=${e=>setFs(e.target.value)}>${['All',...subs].map(s=>html`<option key=${s}>${s}</option>`)}</select><select style=${{width:'auto'}} value=${ft} onChange=${e=>setFt(e.target.value)}>${['All','Correct','Incorrect','Partial','Unattempted','Marked for Review','Slow (>2 min)','Time Traps'].map(s=>html`<option key=${s}>${s}</option>`)}</select></div>
+<div className="ov" style=${{marginTop:8}}><table><thead><tr><th>#</th><th>Subject / Chapter</th><th>Type</th><th>Your Ans</th><th>Correct</th><th>Marks</th><th>Time</th><th>Solution</th></tr></thead><tbody>${shown.map(r=>html`<React.Fragment key=${r.n}><tr><td>${r.n}</td><td>${r.sub}<br/><span className="mut">${r.chapter}</span></td><td>${r.type}</td><td>${ansText(r.q,r.a)}</td><td>${corText(r.q)}</td><td className=${r.m>0?'ok':r.m<0?'bad':''}>${r.m>0?'+':''}${r.m}<br/><span className="mut">${r.st}${r.mr?' · MR':''}</span></td><td>${r.t}s${trap(r)?' ⏱':''}</td><td><div className="row"><button className="btn" onClick=${()=>setOpen({...open,[r.n]:!open[r.n]})}>${open[r.n]?'Hide':'View'}</button><button className="btn" onClick=${()=>bm(r)}>${isb(r)?'★':'☆'} Notebook</button></div></td></tr>${open[r.n]&&html`<tr><td colSpan="8"><${Mx} tag="div" t=${'Q: '+r.q.text}/><b>Solution:</b> <${Mx} t=${r.q.solution||'No solution provided.'}/></td></tr>`}</React.Fragment>`)}</tbody></table></div></div></div>`}
+
+function App(){
+const [scr,setScr]=useState('home');const [view,setView]=useState('dash');const [user,setUser]=useState(null);const [guest,setGuest]=useState(()=>{try{return LS.getItem('nta_guestmode')==='1'}catch(e){return false}});const [ready,setReady]=useState(!auth);const [test,setTest]=useState(null);const [strict,setStrict]=useState(true);const [res,setRes]=useState(null);const [run,setRun]=useState(0);const [init,setInit]=useState(null);
+const [tests,setTests]=useState(()=>ld('nta_tests',{}));const [hist,setHist]=useState(()=>ld('nta_hist',[]));const [sess,setSess]=useState(()=>ld('nta_sess',null));const [theme,setTheme]=useState(()=>ld('nta_theme',null));
+useEffect(()=>{if(theme)document.documentElement.setAttribute('data-theme',theme)},[theme]);
+useEffect(()=>{if(!auth)return;return onAuthStateChanged(auth,async u=>{UID=u?u.uid:null;NS=u?'u_'+u.uid+'_':'guest_';seen.tests.clear();seen.attempts.clear();seen.mistakes.clear();setUser(u?{uid:u.uid,email:u.email,name:u.displayName}:null);let T=ld('nta_tests',{}),H=ld('nta_hist',[]);
+if(u){try{const c=await fbPull();T={...T,...c.tests};const ids=new Set(c.hist.map(h=>h.id));H=[...c.hist,...H.filter(h=>!ids.has(h.id))].sort((a,b)=>a.id-b.id);const bk=ld('nta_book',[]),ks=new Set(c.book.map(b=>b.key));sv('nta_book',[...c.book,...bk.filter(b=>!ks.has(b.key))]);sv('nta_tests',T);sv('nta_hist',H)}catch(e){console.warn('Cloud sync failed',e)}}
+setTests(T);setHist(H);setSess(ld('nta_sess',null));setScr('home');setReady(true)})},[]);
+const tog=()=>{const cur=theme||(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');const n=cur==='dark'?'light':'dark';setTheme(n);sv('nta_theme',n)};
+const onLoad=(t,s)=>{const nt={...tests,[hid(t)]:t};setTests(nt);sv('nta_tests',nt);setTest(t);setStrict(s);setInit(null);setScr('instr')};
+const openTest=id=>{setTest(tests[id]);setInit(null);setScr('instr')};
+const begin=()=>{if(strict&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});setInit(null);setRun(r=>r+1);setScr('exam')};
+const discard=()=>{rm('nta_sess');setSess(null)};
+const resume=()=>{const t=tests[sess.tid];if(!t){discard();return}setTest(t);setStrict(sess.strict);setInit(sess);setRun(r=>r+1);setScr('exam')};
+const finish=r=>{const id=hid(r.test);const total=r.rows.reduce((a,x)=>a+x.m,0),max=r.rows.reduce((a,x)=>a+x.max,0),at=r.rows.filter(x=>x.st!=='Unattempted'),ok=r.rows.filter(x=>x.st==='Correct'||x.st==='Partial').length;
+const rec={id:Date.now(),tid:id,title:r.test.title,date:new Date().toISOString(),taken:r.taken,total,max,acc:at.length?Math.round(ok/at.length*100):0,vio:r.vio,rows:r.rows.map(({q,...x})=>x)};
+const nh=[...hist,rec];setHist(nh);sv('nta_hist',nh);rm('nta_sess');setSess(null);setRes({...r,tid:id,no:nh.filter(h=>h.tid===id).length,date:rec.date});setScr('report')};
+const review=a=>{const t=tests[a.tid];if(!t)return;const f=flatten(t);setTest(t);setRes({test:t,tid:a.tid,taken:a.taken,vio:a.vio,no:hist.filter(h=>h.tid===a.tid&&h.id<=a.id).length,date:a.date,rows:a.rows.map(x=>({...x,q:f[x.n-1].q}))});setScr('report')};
+const backup=()=>JSON.stringify({v:1,tests,hist,book:ld('nta_book',[])});
+const restore=raw=>{try{const o=JSON.parse(raw);if(!o||typeof o!=='object'||!o.tests)throw new Error('not a valid backup (missing "tests")');const nt={...tests,...o.tests};const ids=new Set(hist.map(h=>h.id));const nh=[...hist,...(o.hist||[]).filter(h=>!ids.has(h.id))];const bk=ld('nta_book',[]);const ks=new Set(bk.map(b=>b.key));const nb=[...bk,...(o.book||[]).filter(b=>!ks.has(b.key))];setTests(nt);setHist(nh);sv('nta_tests',nt);sv('nta_hist',nh);sv('nta_book',nb);return 'Backup restored: '+Object.keys(o.tests).length+' tests, '+(o.hist||[]).length+' attempts.'}catch(e){return 'Import failed: '+e.message}};
+const delTest=id=>{const nt={...tests};delete nt[id];setTests(nt);sv('nta_tests',nt)};
+const cand=user?(user.email||user.name):'Guest';const mkRes=a=>{const t=tests[a.tid];if(!t)return null;const f=flatten(t);return{test:t,tid:a.tid,taken:a.taken,vio:a.vio,no:hist.filter(h=>h.tid===a.tid&&h.id<=a.id).length,date:a.date,rows:a.rows.map(x=>({...x,q:f[x.n-1].q}))}};
+const body=scr==='home'?html`<${Home} view=${view} go=${setView} pdf=${a=>{const r=mkRes(a);if(r)printReport(r,false,cand)}} tests=${tests} hist=${hist} sess=${sess} onLoad=${onLoad} openTest=${openTest} review=${review} resume=${resume} discard=${discard} backup=${backup} restore=${restore} delTest=${delTest}/>`
+:scr==='instr'?html`<${Instr} test=${test} onBegin=${begin} onBack=${()=>setScr('home')}/>`
+:scr==='exam'?html`<${Exam} key=${run} test=${test} strict=${strict} init=${init} tid=${hid(test)} onFinish=${finish}/>`
+:html`<${Report} onPdf=${all=>printReport(res,all,cand)} key=${res.tid+'-'+res.taken+'-'+res.rows.length} res=${res} onRetake=${()=>{setTest(res.test);setScr('instr')}} onHome=${()=>setScr('home')}/>`;
+const logout=async()=>{try{LS.removeItem('nta_guestmode')}catch(e){}setGuest(false);if(auth&&user)await signOut(auth);setScr('home')};
+const go=k=>{setView(k);setScr('home')};
+if(!ready)return html`<div className="w">Loading…</div>`;
+if(!user&&!guest)return html`<${Landing} onGuest=${()=>{try{LS.setItem('nta_guestmode','1')}catch(e){}setGuest(true)}}/>`;
+return html`<div>${scr!=='exam'&&html`<${Nav} view=${scr==='home'?view:''} go=${go} user=${user} onLogout=${logout} tog=${tog}/>`}${body}<span onClick=${tog} title="Dark / Eye-comfort mode" style=${{display:scr==='exam'?'block':'none',position:'fixed',left:8,bottom:8,zIndex:5,cursor:'pointer',background:'var(--card)',border:'1px solid var(--bd)',borderRadius:20,padding:'4px 8px',fontSize:14}}>🌓</span></div>`}
+function AppOld(){const [scr,setScr]=useState('start');const [test,setTest]=useState(null);const [strict,setStrict]=useState(true);const [res,setRes]=useState(null);const [customs,setCustoms]=useState([]);const [run,setRun]=useState(0);
+const onLoad=(t,s)=>{if(t!==DEMO&&!customs.includes(t))setCustoms(c=>[...c,t]);setTest(t);setStrict(s);setScr('instr')};
+const begin=()=>{if(strict&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});setRun(r=>r+1);setScr('exam')};
+if(scr==='start')return html`<${Start} onLoad=${onLoad} customs=${customs}/>`;
+if(scr==='instr')return html`<${Instr} test=${test} onBegin=${begin} onBack=${()=>setScr('start')}/>`;
+if(scr==='exam')return html`<${Exam} key=${run} test=${test} strict=${strict} onFinish=${r=>{setRes(r);setScr('report')}}/>`;
+return html`<${Report} res=${res} onRetake=${()=>setScr('instr')} onHome=${()=>setScr('start')}/>`}
+ReactDOM.createRoot(document.getElementById('root')).render(React.createElement(App));
+</script></body></html>
